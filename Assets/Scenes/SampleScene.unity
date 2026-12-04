@@ -288,6 +288,8 @@ MonoBehaviour:
   acceleration: 10
   maxSpeed: 20
   brakePower: 20
+  turnSpeed: 120
+  allowTurning: 1
   isBatteryDead: 0
 --- !u!1 &51219924
 GameObject:
@@ -793,6 +795,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1491633567
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1491633568}
+  m_Layer: 0
+  m_Name: FirePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1491633568
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1491633567}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2100339460}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1514968743
 GameObject:
@@ -1346,6 +1379,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1514968744}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1491633568}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
       insertIndex: -1
@@ -1353,6 +1389,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2100339458}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2100339461}
   m_SourcePrefab: {fileID: 100100000, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
 --- !u!1 &2100339455 stripped
 GameObject:
@@ -1399,6 +1438,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ad84aee93b7474c0198a07cc31240553, type: 3}
   m_PrefabInstance: {fileID: 2100339454}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2100339461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100339455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030678a133bb642c085b4ecb9e9fcdd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShindoGoldenBarrage
+  goldenBallPrefab: {fileID: 6939824528525756573, guid: 6f18c04e3a12f4854be3ccdd57c6a66c, type: 3}
+  firePoint: {fileID: 1491633568}
+  fireRate: 0.05
+  launchSpeed: 35
+  spreadAngle: 4.5
+  ballLifeTime: 4
+  isFiring: 0
+  manualFireKey: 32
 --- !u!1 &2108252933
 GameObject:
   m_ObjectHideFlags: 0
